@@ -83,7 +83,7 @@
     "qrcode.react": "^4.2.0",
     "ts-loader": "^7.0.4",
     "tsx": "^4.23.15",
-    "typescript": "^5.8.2",
+    "typescript": "^7.1.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1"
   },
